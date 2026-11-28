@@ -10,6 +10,8 @@ This repository is forked from [yingyanzhitong/pasto](https://github.com/yingyan
 
 The source version is **1.0.9-dev.1**. Fixes cover image-only filtering, list and selection synchronization, and context-menu selection after horizontal scrolling. It also improves whole-Stack paste, image background removal, and bulk pinning through MCP. Native search/context-menu regression checks and five core checks passed. The full MCP suite still depends on outdated JSON fixtures. Development builds use ad hoc signing and may require removing and re-adding Accessibility permission after an update.
 
+This repository includes app source, resources, build/check scripts, documentation, and licensing. Generated `reports/` and `decompiled/` analysis artifacts are available in the upstream repository.
+
 The upstream website, stable downloads, and historical releases linked below belong to the original project. This repository maintains the fixed source.
 
 **A free, local clipboard manager for macOS.** Save what you copy, browse it as cards, and search and organize content you use often.
