@@ -44,13 +44,13 @@ Pasto 面向 **macOS 14+，支持 Intel（x86_64）和 Apple 芯片（arm64）**
 
 检查仅请求公开版本信息。离线或请求失败时可重试，剪贴板功能可继续使用。**1.0.5 及更早的已发布安装包尚无此入口，需要先手动安装 1.0.6 或更新版本。**
 
-本机隔离应用已完成实际 Sparkle 下载、安装和重启，但更新后辅助功能授权丢失。[查看实测记录](reports/replica/in-app-update-accessibility-test-2026-11-04.md)。
+本机隔离应用已完成实际 Sparkle 下载、安装和重启，但更新后辅助功能授权丢失。[查看实测记录](https://github.com/yingyanzhitong/pasto/blob/ff8b4eb4937b126e255332ea0b7063d7b5dc6bb6/reports/replica/in-app-update-accessibility-test-2026-11-04.md)。
 
 ## 1.0.5 兼容性修复
 
 修复安装后打开设置时的资源加载闪退，以及部分 Paste 分组导入失败。补齐资源、旧系统外观和双架构打包兼容处理，保留本机已有历史及分组。
 
-arm64 与 Rosetta x86_64 定向测试已通过，旧系统及 Intel 真机仍待复测。旧版 v4/v5-old 数据库请先用新版 Paste 升级。[查看兼容迁移报告](reports/replica/paste-compatibility-migration-2026-11-04.md)。
+arm64 与 Rosetta x86_64 定向测试已通过，旧系统及 Intel 真机仍待复测。旧版 v4/v5-old 数据库请先用新版 Paste 升级。[查看兼容迁移报告](https://github.com/yingyanzhitong/pasto/blob/ff8b4eb4937b126e255332ea0b7063d7b5dc6bb6/reports/replica/paste-compatibility-migration-2026-11-04.md)。
 
 ## 界面
 
@@ -128,7 +128,7 @@ Pasto 在本机保存剪贴板内容。截图、日志和归档可能包含个�
 需要 macOS 14+、Intel 或 Apple 芯片 Mac、Xcode Command Line Tools（Swift 工具链）和 Python 3。为获得 macOS 26 的原生控件新外观，请使用 Xcode 26 或更新的 Command Line Tools 构建；运行最低版本仍为 macOS 14。首次构建通过 SwiftPM 下载校验固定版本的 Sparkle 二进制框架，用于应用内更新。
 
 ```sh
-git clone https://github.com/yingyanzhitong/pasto.git
+git clone https://github.com/60ke/pasto.git
 cd pasto
 bash replica/scripts/build-app.sh
 open replica/dist/Pasto.app
@@ -176,7 +176,7 @@ Pasto 基于 **Paste 6.6.6** 的 REA / Ghidra 静态逆向证据独立重写；�
 
 现有原版机器码分析与地址证据来自 **arm64**。Pasto 提供包含两个架构的单个 Universal DMG，不表示已反编译原版 x86_64，也不表示 Intel 与 Apple 芯片上的全功能回归均已通过。
 
-研究过程见 [逆向研究说明](docs/REVERSE_ENGINEERING.md)；当前证据与剩余差异见 [集中功能核对报告](reports/replica/fast-coverage-audit.md)。二进制地址数量、伪代码导出数量和已登记实现数均不能换算为产品完成百分比；构建、安装和单项操作成功也不等于完整交互验收。
+研究过程见 [逆向研究说明](docs/REVERSE_ENGINEERING.md)；当前证据与剩余差异见 [集中功能核对报告](https://github.com/yingyanzhitong/pasto/blob/ff8b4eb4937b126e255332ea0b7063d7b5dc6bb6/reports/replica/fast-coverage-audit.md)。二进制地址数量、伪代码导出数量和已登记实现数均不能换算为产品完成百分比；构建、安装和单项操作成功也不等于完整交互验收。
 
 ## 开源许可
 

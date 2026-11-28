@@ -44,13 +44,13 @@ Version 1.0.6 adds **Check for Updates** and **Download and Install** to **About
 
 The request contains only public release information. Offline and failed checks can be retried while clipboard features remain available. **Published installers through 1.0.5 do not contain this entry. Install 1.0.6 or a newer version manually first.**
 
-A local isolated app completed a real Sparkle download, installation, and relaunch, but lost Accessibility authorization after the update. See the [test record](reports/replica/in-app-update-accessibility-test-2026-11-04.md) (Chinese).
+A local isolated app completed a real Sparkle download, installation, and relaunch, but lost Accessibility authorization after the update. See the [test record](https://github.com/yingyanzhitong/pasto/blob/ff8b4eb4937b126e255332ea0b7063d7b5dc6bb6/reports/replica/in-app-update-accessibility-test-2026-11-04.md) (Chinese).
 
 ## Version 1.0.5 compatibility fixes
 
 Fixes resource-loading crashes when opening Settings after installation and failures importing some Paste collections. Updates resource lookup, older-system appearance branches, and universal packaging while preserving existing local history and collections.
 
-Targeted arm64 and Rosetta x86_64 tests passed. Older macOS releases and native Intel hardware still need testing. Upgrade legacy v4/v5-old databases with a current Paste version before importing. See the [compatibility migration report](reports/replica/paste-compatibility-migration-2026-11-04.md) (Chinese).
+Targeted arm64 and Rosetta x86_64 tests passed. Older macOS releases and native Intel hardware still need testing. Upgrade legacy v4/v5-old databases with a current Paste version before importing. See the [compatibility migration report](https://github.com/yingyanzhitong/pasto/blob/ff8b4eb4937b126e255332ea0b7063d7b5dc6bb6/reports/replica/paste-compatibility-migration-2026-11-04.md) (Chinese).
 
 ## Screenshots
 
@@ -128,7 +128,7 @@ Pasto stores clipboard content locally. Screenshots, logs, and archives may cont
 You need macOS 14+, an Intel or Apple silicon Mac, Xcode Command Line Tools (the Swift toolchain), and Python 3. Build with Xcode 26 or newer Command Line Tools for the native macOS 26 control design; the minimum runtime remains macOS 14. The first build downloads a checksum-pinned Sparkle binary framework through SwiftPM for in-app updates.
 
 ```sh
-git clone https://github.com/yingyanzhitong/pasto.git
+git clone https://github.com/60ke/pasto.git
 cd pasto
 bash replica/scripts/build-app.sh
 open replica/dist/Pasto.app
@@ -176,7 +176,7 @@ Pasto is independently rewritten using **Paste 6.6.6** static reverse-engineerin
 
 The existing original machine-code analysis and address evidence are from **arm64**. Providing one Universal DMG with both architectures does not mean the original x86_64 app has been decompiled or that all features have passed regression testing on Intel and Apple silicon.
 
-See the [reverse-engineering notes](docs/REVERSE_ENGINEERING.md) for the research process and the [consolidated feature audit](reports/replica/fast-coverage-audit.md) for current evidence and remaining differences; both are in Chinese. Binary address counts, exported pseudocode counts, and registered implementation counts cannot be converted into a product completion percentage. A successful build, installation, or individual action also does not constitute full interaction verification.
+See the [reverse-engineering notes](docs/REVERSE_ENGINEERING.md) for the research process and the [consolidated feature audit](https://github.com/yingyanzhitong/pasto/blob/ff8b4eb4937b126e255332ea0b7063d7b5dc6bb6/reports/replica/fast-coverage-audit.md) for current evidence and remaining differences; both are in Chinese. Binary address counts, exported pseudocode counts, and registered implementation counts cannot be converted into a product completion percentage. A successful build, installation, or individual action also does not constitute full interaction verification.
 
 ## Open-source license
 
