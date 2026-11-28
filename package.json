@@ -1,0 +1,16 @@
+{
+  "name": "pasto",
+  "version": "1.0.9-dev.1",
+  "private": true,
+  "description": "Pasto：免费、离线的原生 macOS 剪贴板工具",
+  "scripts": {
+    "inventory": "python3 scripts/inventory.py",
+    "decompile": "python3 scripts/decompile.py",
+    "build:app": "bash replica/scripts/build-app.sh",
+    "test:core": "swift run --package-path replica pasto-core-tests",
+    "test:mcp": "python3 replica/scripts/test-mcp.py",
+    "test:original": "python3 replica/scripts/test-original-functions.py",
+    "build:icon": "swift replica/scripts/build-icon.swift",
+    "build:dmg": "python3 replica/scripts/release-ci.py package"
+  }
+}
