@@ -1,0 +1,66 @@
+{
+  "tool": "built-in image_gen",
+  "status": "Design candidates; installed icon unchanged",
+  "designs": [
+    {
+      "id": "01-paper-ribbon",
+      "name": "朱砂折纸",
+      "source": "01-paper-ribbon.png",
+      "prompt": "Use case: logo-brand. Create exactly ONE new square desktop application icon for a clipboard history / saved snippets app. This is an independent alternative design, not a variation of a prior image. Concept: A single flowing ivory paper ribbon folds into the recognizable silhouette of a clipboard and one broad clip. Rich vermilion rounded-square tile. Sculptural folded-paper simplicity, restrained soft depth, bold clean edges. Composition: single centered icon with balanced padding, legible at 32px, tile occupies approximately 86% of canvas. Actual transparent background outside tile, immaculate smooth alpha boundary, no external shadow or stray pixels. No letters, monograms, words, numbers, watermarks, mockup, multi-icon grid or presentation board. One high-quality square 1024x1024 final icon."
+    },
+    {
+      "id": "02-copy-stamp",
+      "name": "明黄复制卡",
+      "source": "02-copy-stamp.png",
+      "prompt": "Use case: logo-brand. Create exactly ONE new square desktop application icon for a clipboard history / saved snippets app. This is an independent alternative design, not a variation of a prior image. Concept: Two offset chunky rounded document cards forming the universal copy symbol, the front card in warm cream with two thick graphite text strokes and a tiny integrated square clip. Golden yellow rounded-square tile. Flat playful editorial geometry, no gradients, strong dark outlines. Composition: single centered icon with balanced padding, legible at 32px, tile occupies approximately 86% of canvas. Actual transparent background outside tile, immaculate smooth alpha boundary, no external shadow or stray pixels. No letters, monograms, words, numbers, watermarks, mockup, multi-icon grid or presentation board. One high-quality square 1024x1024 final icon."
+    },
+    {
+      "id": "03-glass-vault",
+      "name": "紫晶玻璃",
+      "source": "03-glass-vault.png",
+      "prompt": "Use case: logo-brand. Create exactly ONE new square desktop application icon for a clipboard history / saved snippets app. This is an independent alternative design, not a variation of a prior image. Concept: A smoked translucent violet clipboard-shaped container holding two luminous pale lavender saved cards. Deep aubergine rounded-square tile. Refined frosted glass, controlled internal reflections, simple oversized shapes, no neon glow outside the tile. Composition: single centered icon with balanced padding, legible at 32px, tile occupies approximately 86% of canvas. Actual transparent background outside tile, immaculate smooth alpha boundary, no external shadow or stray pixels. No letters, monograms, words, numbers, watermarks, mockup, multi-icon grid or presentation board. One high-quality square 1024x1024 final icon."
+    },
+    {
+      "id": "04-tab-folder",
+      "name": "陶土收纳盒",
+      "source": "04-tab-folder.png",
+      "prompt": "Use case: logo-brand. Create exactly ONE new square desktop application icon for a clipboard history / saved snippets app. This is an independent alternative design, not a variation of a prior image. Concept: An open terracotta pocket holding three ivory clipping cards with staggered rounded colored tabs, a wide front opening clearly expressing a collection of saved snippets. Warm sand rounded-square tile. Tactile matte ceramic aesthetic, earthy restrained colors. Composition: single centered icon with balanced padding, legible at 32px, tile occupies approximately 86% of canvas. Actual transparent background outside tile, immaculate smooth alpha boundary, no external shadow or stray pixels. No letters, monograms, words, numbers, watermarks, mockup, multi-icon grid or presentation board. One high-quality square 1024x1024 final icon."
+    },
+    {
+      "id": "05-pin-note",
+      "name": "森林绿图钉",
+      "source": "05-pin-note.png",
+      "prompt": "Use case: logo-brand. Create exactly ONE new square desktop application icon for a clipboard history / saved snippets app. This is an independent alternative design, not a variation of a prior image. Concept: One bold off-white square note pinned with a large geometric raspberry-red pushpin; a second darker note peeks behind and one dark short line suggests saved text. Deep forest-green rounded-square tile. Crisp minimal flat geometry, slightly oversized pin, strong visual hierarchy. Composition: single centered icon with balanced padding, legible at 32px, tile occupies approximately 86% of canvas. Actual transparent background outside tile, immaculate smooth alpha boundary, no external shadow or stray pixels. No letters, monograms, words, numbers, watermarks, mockup, multi-icon grid or presentation board. One high-quality square 1024x1024 final icon."
+    },
+    {
+      "id": "06-history-loop",
+      "name": "历史循环",
+      "source": "06-history-loop.png",
+      "prompt": "Use case: logo-brand. Create exactly ONE new square desktop application icon for a clipboard history / saved snippets app. This is an independent alternative design, not a variation of a prior image. Concept: Two thick curved coral arrows form an almost closed circular history loop around a tiny clear cream document card with two bold text strokes. Midnight navy rounded-square tile. Clean modern flat vector-like design, beautiful optical balance, distinct from a refresh-only symbol. Composition: single centered icon with balanced padding, legible at 32px, tile occupies approximately 86% of canvas. Actual transparent background outside tile, immaculate smooth alpha boundary, no external shadow or stray pixels. No letters, monograms, words, numbers, watermarks, mockup, multi-icon grid or presentation board. One high-quality square 1024x1024 final icon."
+    },
+    {
+      "id": "07-metal-clip",
+      "name": "铜色金属夹",
+      "source": "07-metal-clip.png",
+      "prompt": "Use case: logo-brand. Create exactly ONE new square desktop application icon for a clipboard history / saved snippets app. This is an independent alternative design, not a variation of a prior image. Concept: A large polished silver bulldog paper clip gripping two charcoal document cards with one broad ivory line. Warm copper rounded-square tile. Premium restrained industrial product-icon style, frontal view, readable chunky silhouette, restrained metal highlights. Composition: single centered icon with balanced padding, legible at 32px, tile occupies approximately 86% of canvas. Actual transparent background outside tile, immaculate smooth alpha boundary, no external shadow or stray pixels. No letters, monograms, words, numbers, watermarks, mockup, multi-icon grid or presentation board. One high-quality square 1024x1024 final icon."
+    },
+    {
+      "id": "08-pixel-stack",
+      "name": "复古像素",
+      "source": "08-pixel-stack.png",
+      "prompt": "Use case: logo-brand. Create exactly ONE new square desktop application icon for a clipboard history / saved snippets app. This is an independent alternative design, not a variation of a prior image. Concept: A highly legible clipboard with three offset saved sheets, constructed from chunky deliberately pixelated shapes, cream paper and dark purple clip on a bright periwinkle square tile with stepped corners. Sophisticated retro 16-bit game icon style, limited palette, pixel-perfect-looking edges, not tiny pixel noise. Composition: single centered icon with balanced padding, legible at 32px, tile occupies approximately 86% of canvas. Actual transparent background outside tile, immaculate smooth alpha boundary, no external shadow or stray pixels. No letters, monograms, words, numbers, watermarks, mockup, multi-icon grid or presentation board. One high-quality square 1024x1024 final icon."
+    },
+    {
+      "id": "09-cutout-window",
+      "name": "蓝白极简",
+      "source": "09-cutout-window.png",
+      "prompt": "Use case: logo-brand. Create exactly ONE new square desktop application icon for a clipboard history / saved snippets app. This is an independent alternative design, not a variation of a prior image. Concept: A pure white rounded-square tile containing a bold ultramarine paper-cut silhouette of two overlapping clipped notes; the top note has a large single negative-space horizontal line. Strict two-color Swiss modernist mark, flat graphic precision, generous negative space, elegant and extremely simple. Composition: single centered icon with balanced padding, legible at 32px, tile occupies approximately 86% of canvas. Actual transparent background outside tile, immaculate smooth alpha boundary, no external shadow or stray pixels. No letters, monograms, words, numbers, watermarks, mockup, multi-icon grid or presentation board. One high-quality square 1024x1024 final icon."
+    },
+    {
+      "id": "10-soft-capsule",
+      "name": "软胶胶囊",
+      "source": "10-soft-capsule.png",
+      "prompt": "Use case: logo-brand. Create exactly ONE new square desktop application icon for a clipboard history / saved snippets app. This is an independent alternative design, not a variation of a prior image. Concept: A friendly mint-colored soft capsule-shaped storage case slightly open, holding two thick pastel pink and pale cream snippet cards; one card has a single dark text dash and a rounded clip. Warm burgundy rounded-square tile. Soft molded-silicone toy aesthetic with very restrained 3D depth, compact inviting silhouette. Composition: single centered icon with balanced padding, legible at 32px, tile occupies approximately 86% of canvas. Actual transparent background outside tile, immaculate smooth alpha boundary, no external shadow or stray pixels. No letters, monograms, words, numbers, watermarks, mockup, multi-icon grid or presentation board. One high-quality square 1024x1024 final icon."
+    }
+  ]
+}

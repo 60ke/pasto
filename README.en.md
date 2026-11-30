@@ -6,6 +6,8 @@
 
 # Pasto
 
+A Linux preview for KDE Plasma Wayland is available in [linux/](linux/README.md), with clipboard history, search, pinboards and permission-based direct paste. It supports configurable global shortcuts, a bottom horizontal panel and vertical panels on either side (following the live pointer across monitors), with toolbar and card styling based on the macOS version. The preview also includes combined type/source/date filters, multi-board pinning, board and full-text editing, corrected button alignment, position-confirmed panel reveal, rounded context menus and a separate categorized settings window. The Linux build uses the new green-and-white clipboard icon. It does not yet have macOS feature parity.
+
 This repository is forked from [yingyanzhitong/pasto](https://github.com/yingyanzhitong/pasto) and maintains fixes on top of upstream 1.0.8. Credit belongs to the original author. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) for the original licensing and attribution.
 
 The source version is **1.0.9-dev.1**. Fixes cover image-only filtering, list and selection synchronization, and context-menu selection after horizontal scrolling. It also improves whole-Stack paste, image background removal, and bulk pinning through MCP. Native search/context-menu regression checks and five core checks passed. The full MCP suite still depends on outdated JSON fixtures. Development builds use ad hoc signing and may require removing and re-adding Accessibility permission after an update.

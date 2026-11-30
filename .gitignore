@@ -8,3 +8,6 @@ __pycache__/
 replica/.build/
 replica/dist/
 replica/.swiftpm/
+linux/.venv/
+linux/build/
+linux/dist/
