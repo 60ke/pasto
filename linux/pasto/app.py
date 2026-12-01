@@ -18,7 +18,7 @@ from PySide6.QtQuick import QQuickWindow
 from PySide6.QtNetwork import QLocalServer, QLocalSocket
 from . import __version__
 from .store import Store, MAX_PAYLOAD
-from .desktop import Desktop
+from .desktop import Desktop, validate_shortcut
 from .layout import panel_geometry
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -68,6 +68,8 @@ class Controller(QObject):
         if seq.count()!=1 or not (seq[0].keyboardModifiers() & (Qt.ControlModifier|Qt.AltModifier|Qt.MetaModifier)):
             self.set_status('请选择包含 Ctrl、Alt 或 Meta 的组合键');return
         normalized=seq.toString(QKeySequence.PortableText)
+        try:validate_shortcut(normalized)
+        except ValueError as error:self.set_status(str(error));return
         if self.demo:self.shortcut_saved(normalized)
         else:self.desktop.submit(self.desktop.set_shortcut(normalized,seq[0].toCombined()))
     def shortcut_saved(self,text):

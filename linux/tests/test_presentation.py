@@ -25,3 +25,9 @@ class PresentationTests(unittest.TestCase):
   c=self.c;generation=c._placement_id;geometry=c._expected_geometry;c.setPanelEdge('left')
   c.position_confirmed(generation,*geometry);self.assertFalse(c.panelReady)
   c.position_confirmed(c._placement_id,*c._expected_geometry);self.assertTrue(c.panelReady)
+
+ def test_paste_shortcuts_cannot_replace_panel_shortcut(self):
+  c=self.c;c.saveShortcut('Ctrl+Alt+Space')
+  for key in ['Ctrl+V','Ctrl+Shift+V','Meta+V','Shift+Insert']:
+   c.saveShortcut(key);self.assertEqual(c.shortcut,'Ctrl+Alt+Space')
+  c.saveShortcut('Meta+Shift+V');self.assertEqual(c.shortcut,'Meta+Shift+V')

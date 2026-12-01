@@ -183,3 +183,5 @@ Pasto 基于 **Paste 6.6.6** 的 REA / Ghidra 静态逆向证据独立重写；�
 ## 开源许可
 
 独立编写的实现源码、工具、文档和新制作的 Pasto 图标按 [MIT License](LICENSE) 开源。**该许可不覆盖原应用的反编译产物、恢复汇编、原版本地化资源或其他原始素材。** 各部分范围及权利说明见 [NOTICE.md](NOTICE.md)。
+
+全局呼出键禁止占用 Ctrl+V、Ctrl+Shift+V、Meta+V 和 Shift+Insert；旧的冲突绑定会迁移到 Ctrl+Alt+Space，避免 Mac 键位映射和终端直接粘贴再次呼出面板。

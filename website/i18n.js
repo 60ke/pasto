@@ -2,7 +2,7 @@
 (() => {
   const messages = {
   "zh-CN": {
-    "linux.preview": "Linux 预览版（KDE Wayland）采用绿白新图标，支持自定义快捷键、底部与左右侧面板（多屏跟随实时鼠标位置），并新增分类筛选、多分组 Pin、文本编辑、圆角菜单和独立设置窗口，定位完成后才显示面板以避免闪跳，界面参照 Mac 版；功能与安装限制请参阅仓库 linux/README.md，尚未发布正式安装包。",
+    "linux.preview": "Linux 预览版（KDE Wayland）采用绿白新图标，支持自定义快捷键、底部与左右侧面板（多屏跟随实时鼠标位置），并新增分类筛选、多分组 Pin、文本编辑、圆角菜单和独立设置窗口，定位完成后才显示面板以避免闪跳，界面参照 Mac 版；功能与安装限制请参阅仓库 linux/README.md，尚未发布正式安装包。 全局呼出键禁止占用 Ctrl+V、Ctrl+Shift+V、Meta+V 和 Shift+Insert；旧的冲突绑定会迁移到 Ctrl+Alt+Space，避免 Mac 键位映射和终端直接粘贴再次呼出面板。",
     "meta.title": "Pasto — 复制过的，都值得留住。",
     "meta.description": "Pasto，免费开源的 Mac 剪贴板工具。保存复制记录，用搜索、收藏分组与 Stack 找回和整理常用内容。支持 Intel 与 Apple 芯片。",
     "meta.socialDescription": "免费的 Mac 剪贴板工具。历史、搜索、分组与 OCR，都留在自己的 Mac。",
@@ -156,7 +156,7 @@
     "language.trigger": "切换语言：{language}"
   },
   "en": {
-    "linux.preview": "The KDE Wayland Linux preview uses a green-and-white icon and supports custom shortcuts, bottom/side panels that follow the live pointer across monitors, and Mac-inspired controls, combined filters, multi-board pinning, full-text editing, rounded menus and a separate settings window, with panel content revealed only after positioning. See linux/README.md for setup and limitations; no stable installer has been released.",
+    "linux.preview": "The KDE Wayland Linux preview uses a green-and-white icon and supports custom shortcuts, bottom/side panels that follow the live pointer across monitors, and Mac-inspired controls, combined filters, multi-board pinning, full-text editing, rounded menus and a separate settings window, with panel content revealed only after positioning. See linux/README.md for setup and limitations; no stable installer has been released. Global activation reserves Ctrl+V, Ctrl+Shift+V, Meta+V and Shift+Insert for paste. Existing conflicting bindings migrate to Ctrl+Alt+Space so Mac key mappings and terminal paste do not reopen the panel.",
     "meta.title": "Pasto | Copy once. Keep it close.",
     "meta.description": "Pasto is a free, open-source clipboard manager for Mac. Save your copy history, search, organize collections, and queue items with Stack. For Intel and Apple silicon.",
     "meta.socialDescription": "A free clipboard manager for Mac. History, search, collections, and OCR stay on your Mac.",

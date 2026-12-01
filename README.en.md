@@ -183,3 +183,5 @@ See the [reverse-engineering notes](docs/REVERSE_ENGINEERING.md) for the researc
 ## Open-source license
 
 The independently written implementation, tools, documentation, and newly created Pasto icon are open source under the [MIT License](LICENSE). **This license does not cover decompiled output from the original app, recovered assembly, original localization resources, or other original materials.** See [NOTICE.md](NOTICE.md) for the scope and rights applicable to each part.
+
+Global activation reserves Ctrl+V, Ctrl+Shift+V, Meta+V and Shift+Insert for paste. Existing conflicting bindings migrate to Ctrl+Alt+Space so Mac key mappings and terminal paste do not reopen the panel.

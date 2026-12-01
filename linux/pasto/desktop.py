@@ -19,6 +19,13 @@ PATH='/io/github/sixtyke/Pasto'
 PORTAL='org.freedesktop.portal.Desktop'
 PORTAL_PATH='/org/freedesktop/portal/desktop'
 
+PASTE_SHORTCUTS={'Ctrl+V','Ctrl+Shift+V','Meta+V','Shift+Ins','Shift+Insert'}
+SAFE_SHORTCUT='Ctrl+Alt+Space'
+
+def validate_shortcut(text):
+    if text in PASTE_SHORTCUTS:
+        raise ValueError('此组合键用于系统粘贴（含 Mac 键位映射），请改用 Ctrl+Alt+Space 等其他组合键')
+
 class API(ServiceInterface):
     def __init__(self, owner):super().__init__(BUS);self.owner=owner
     @method()
@@ -100,7 +107,11 @@ class Desktop(QObject):
         self.accel=await self.interface('org.kde.kglobalaccel','/kglobalaccel','org.kde.KGlobalAccel')
         from PySide6.QtGui import QKeySequence
         keys=await self.accel.call_shortcut(['kwin','PastoShowHistory','KWin','Pasto：剪贴板历史'])
-        if keys:self.shortcutChanged.emit(QKeySequence(keys[0]).toString(QKeySequence.PortableText))
+        if keys:
+            current=QKeySequence(keys[0]).toString(QKeySequence.PortableText)
+            if any(QKeySequence(key).toString(QKeySequence.PortableText) in PASTE_SHORTCUTS for key in keys):
+                await self.set_shortcut(SAFE_SHORTCUT,QKeySequence(SAFE_SHORTCUT)[0].toCombined())
+            else:self.shortcutChanged.emit(current)
         self.ready.emit();self.status.emit('已就绪')
         if self.token_path and self.token_path.exists():self.loop.create_task(self.guarded(self.enable_input()))
     async def load_script(self,path,name):
@@ -108,6 +119,7 @@ class Desktop(QObject):
         if reply.message_type==MessageType.ERROR:raise RuntimeError(reply.body[0])
         return reply.body[0]
     async def set_shortcut(self, text, key):
+        validate_shortcut(text)
         action=['kwin','PastoShowHistory','KWin','Pasto：剪贴板历史']
         owner=await self.accel.call_action(key)
         if owner and owner[:2]!=action[:2]:
@@ -199,8 +211,7 @@ class Desktop(QObject):
         await self.kwin.call_unload_script('pasto-restore')
         sid=await self.load_script(path,'pasto-restore')
         if sid<0:raise RuntimeError('无法恢复目标窗口')
-        reply=await self.bus.call(Message(destination='org.kde.KWin',path='/Scripting/Script'+str(sid),interface='org.kde.kwin.Script',member='run'))
-        if reply.message_type==MessageType.ERROR:raise RuntimeError(str(reply.body))
+        await self.kwin.call_start()
         for _ in range(25):
             if self.focused==ident:break
             await asyncio.sleep(.04)
